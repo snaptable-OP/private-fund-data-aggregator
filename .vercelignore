@@ -1,0 +1,15 @@
+# Files and directories to ignore when deploying to Vercel
+.env.local
+.env*.local
+node_modules
+.next
+.DS_Store
+*.log
+README.md
+SETUP.md
+TROUBLESHOOTING.md
+SUPABASE_SETUP_GUIDE.md
+SCHEMA_UPDATE_SUMMARY.md
+HOW_TO_SEE_LOGS.md
+VERCEL_DEPLOYMENT.md
+
